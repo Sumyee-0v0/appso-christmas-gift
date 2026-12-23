@@ -1,0 +1,59 @@
+# 声音来源与授权
+
+全部可以商用、可以改、不用署名。列在这里是为了以后查得到出处。
+
+## 音乐（tune_*.ogg，七首循环）
+
+编曲是本项目自己写的（`R/sound/songs.py`），旋律都是公有领域：
+
+| 文件 | 用在 | 旋律 | 年代 |
+| --- | --- | --- | --- |
+| tune_plaza | 广场和村里走路 | Silent Night（Franz Xaver Gruber） | 1818 |
+| tune_eve | 广场，和上一首轮着放 | Greensleeves（What Child Is This 的曲调，英国民歌） | 1580 年前后 |
+| tune_sled | 狗拉雪橇 | Jingle Bells（James Pierpont） | 1857 |
+| tune_cabin | 圣诞老人办公室、合影、其它小屋 | Deck the Halls（威尔士民歌 Nos Galan） | 16 世纪 |
+| tune_grill | 三文鱼小屋 | Good King Wenceslas 的曲调 Tempus adest floridum | 1582 |
+| tune_post | 邮局 | We Wish You a Merry Christmas（英国民歌） | 传统 |
+| tune_magic | 冰雪魔法、冰雪小镇 | 自己写的，借了 Shchedryk 的四个音动机（Mykola Leontovych，1921 年去世） | 1916 |
+
+乐器采样（真实录音）：
+
+| 音色库 | 用到的乐器 | 授权 |
+| --- | --- | --- |
+| VSCO 2 Community Edition，github.com/sgossner/VSCO-2-CE | 小提琴、中提琴、大提琴、低音提琴、长笛、单簧管、双簧管、大管、圆号、小号 | CC0 1.0 |
+| Versilian Community Sample Library，github.com/sgossner/VCSL | 立式钢琴、竖琴、钟琴、手钟、颤音琴、酒杯、口琴、拨弦扬琴、雪橇铃、沙锤、木鱼、三角铁、风铃 | CC0 1.0 |
+| FreePats Spanish Classical Guitar，github.com/freepats/spanish-classical-guitar | 古典吉他 | CC0 1.0 |
+
+八音盒是程序算出来的（钢梳的振动模态）。
+
+## 音效（fx.ogg）
+
+| 原文件 | 名称 | 录音者 | 出处 | 授权 |
+| --- | --- | --- | --- | --- |
+| default_snow_footstep.1–5（Luanti minetest_game） | 踩雪脚步 | Ryding | http://freesound.org/people/Ryding/sounds/94337/ | CC0 |
+| wind.ogg（GNOME Blanket） | Wind | felix.blume | https://freesound.org/people/felix.blume/sounds/217506/ | CC0 |
+| 1-103999-A | Wood_Knocks_2.aif | RutgerMuller | http://www.freesound.org/people/RutgerMuller/sounds/103999/ | CC0 |
+| 1-17808-A | Foc.WAV | Everard | http://www.freesound.org/people/Everard/sounds/17808/ | CC0 |
+| 1-51805-A | door hinge squeak creak o,c.aiff | kyles | http://www.freesound.org/people/kyles/sounds/51805/ | CC0 |
+| 1-51805-C | door hinge squeak creak o,c.aiff | kyles | http://www.freesound.org/people/kyles/sounds/51805/ | CC0 |
+| 1-51805-E | door hinge squeak creak o,c.aiff | kyles | http://www.freesound.org/people/kyles/sounds/51805/ | CC0 |
+| 2-122104-A | Dog barking at night (nice reflection).wav | rickyjezz | http://www.freesound.org/people/rickyjezz/sounds/122104/ | CC0 |
+| 2-122104-B | Dog barking at night (nice reflection).wav | rickyjezz | http://www.freesound.org/people/rickyjezz/sounds/122104/ | CC0 |
+| 2-123712-A | creaking-wood-screws.AIF | alienistcog | http://www.freesound.org/people/alienistcog/sounds/123712/ | CC0 |
+| 2-133889-A | Large wood door Knocking | aroth4 | http://www.freesound.org/people/aroth4/sounds/133889/ | CC0 |
+| 2-152964-A | 003_click.wav | JL_barrett | http://www.freesound.org/people/JL_barrett/sounds/152964/ | CC0 |
+| 3-117504-A | winter wind 01a.aiff | klangfabrik | http://www.freesound.org/people/klangfabrik/sounds/117504/ | CC0 |
+| 3-145774-A | crackling_fire_021012.wav | sagetyrtle | http://www.freesound.org/people/sagetyrtle/sounds/145774/ | CC0 |
+| 3-94355-A | Knakande d\xf6rr.wav | Ryding | http://www.freesound.org/people/Ryding/sounds/94355/ | CC0 |
+| 4-107120-A | CrDr_005.wav | tec studios | http://www.freesound.org/people/tec%20studios/sounds/107120/ | CC0 |
+| 4-181563-A | Fire Crackling 01.wav | kingsrow | http://www.freesound.org/people/kingsrow/sounds/181563/ | CC0 |
+| 4-198962-B | footsteps on wood | Mydo1 | http://www.freesound.org/people/Mydo1/sounds/198962/ | CC0 |
+| 5-186924-A | Fire_Loop.wav | ReadeOnly | http://www.freesound.org/people/ReadeOnly/sounds/186924/ | CC0 |
+| 5-189212-A | Burning Fire | Vurca | http://www.freesound.org/people/Vurca/sounds/189212/ | CC0 |
+| 5-219044-A | Church Clock Strikes 12.wav | JarredGibb | http://www.freesound.org/people/JarredGibb/sounds/219044/ | CC0 |
+| 5-263501-A | footsteps wet snow.wav | lwdickens | http://www.freesound.org/people/lwdickens/sounds/263501/ | CC0 |
+| 5-51149-A | Footsteps Wooden Stairs Squeaking 1.wav | RutgerMuller | http://www.freesound.org/people/RutgerMuller/sounds/51149/ | CC0 |
+
+带编号的片段取自 ESC-50 数据集。那份数据集整体是 CC BY-NC，但它的 LICENSE 逐条写明了每个片段自己的授权，这里只挑了标为 CC0 的，按片段原本的授权用。
+
+油脂滋啦、扇风、布料、纸张、狗喘气、雪橇滑行是 `R/sound/sfx.py` 里算出来的，没有外部素材。`bark.wav` 是项目原来就有的。
